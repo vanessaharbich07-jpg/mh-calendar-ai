@@ -7,9 +7,10 @@ const openai = new OpenAI({
 
 
 export default async function handler(req, res) {
-  if (req.method !== "POST") {
-    return res.status(405).json({ error: "Only POST allowed" });
-  }
+if (req.method !== "POST") {
+  return res.status(200).json({ status: "Calendar AI is running ✅" });
+}
+
 
   const { events } = req.body;
 
